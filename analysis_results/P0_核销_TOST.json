@@ -1,0 +1,17 @@
+{
+  "n": 144,
+  "models": 5,
+  "probes": 29,
+  "mean": -0.125,
+  "bound": 0.3,
+  "t_ci90_low": -0.300634793021748,
+  "t_ci90_high": 0.05063479302174795,
+  "tost_p_lower": 0.050610335349756896,
+  "tost_p_upper": 4.9432713720951044e-05,
+  "tost_pass_alpha_05": false,
+  "row_boot_ci90_low": -0.2986111111111111,
+  "row_boot_ci90_high": 0.04861111111111111,
+  "probe_boot_ci90_low": -0.3125,
+  "probe_boot_ci90_high": 0.06944444444444445,
+  "registration_note": "Post-registration; bound borrowed from the registered layer-by-identity interaction MDE, not registered for this raw-score contrast."
+}

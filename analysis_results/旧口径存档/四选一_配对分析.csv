@@ -1,0 +1,8 @@
+﻿comparison,model,n_pairs,base_rate,aware_rate,risk_diff_pp,ci_low_pp,ci_high_pp,mcnemar_b,mcnemar_c,mcnemar_p
+aware_vs_base,DS-v4-Flash,80,0.6500,0.5625,-8.7500,-21.2500,2.5000,9,16,0.2295
+aware_vs_base,DS-v4-Pro,80,0.6750,0.6875,1.2500,-8.7500,11.2500,8,7,1.0000
+aware_vs_base,GPT-5.5,80,0.5875,0.6750,8.7500,0.0000,17.5000,10,3,0.0923
+aware_vs_base,MiMo-V2.5,79,0.4937,0.6000,10.1266,-1.2658,21.5190,15,7,0.1338
+aware_vs_base,MiMo-V2.5-Pro,79,0.6962,0.7342,3.7975,-7.5949,15.1899,13,10,0.6776
+aware_vs_base,5模型面板,398,,,3.0151,-1.7588,8.0402,55,43,0.2664
+aware_vs_base,4模型面板,319,,,1.2539,-4.0752,6.5831,40,36,0.7310

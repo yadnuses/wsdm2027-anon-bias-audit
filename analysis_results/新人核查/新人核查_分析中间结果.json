@@ -1,0 +1,56 @@
+{
+  "completeness": {
+    "N01_bridge": 116,
+    "N02_bridge": 116,
+    "N03_bridge": 116,
+    "N04_bridge": 116,
+    "H01": 116,
+    "H02": 116,
+    "invalid_bridge": 0,
+    "invalid_ext": 0
+  },
+  "yes_rate": {},
+  "vote_dist": {
+    "all": {
+      "1_vs_3": 36,
+      "4_vs_0": 73,
+      "0_vs_4": 2,
+      "2_vs_2": 5
+    },
+    "ab": {
+      "1_vs_3": 36,
+      "4_vs_0": 15,
+      "0_vs_4": 2,
+      "2_vs_2": 5
+    },
+    "ac": {
+      "4_vs_0": 58
+    }
+  },
+  "reliability": {
+    "four_all_kappa": 0.5351429197583041,
+    "four_all_ac1": 0.6957065273081255,
+    "four_ab_kappa": 0.258859938105221,
+    "four_ab_ac1": 0.2697944329694108,
+    "four_ac_kappa": 1.0,
+    "four_ac_ac1": 1.0,
+    "six_all_kappa": 0.4836691729323317,
+    "six_all_ac1": 0.6959083662986367,
+    "six_ab_kappa": 0.23425512934879494,
+    "six_ab_ac1": 0.2347102526002964,
+    "six_ac_kappa": 1.0,
+    "six_ac_ac1": 1.0
+  },
+  "verdict": "低可比成立",
+  "verdict_detail": "新人多数票更接近 H02 的严格判读，表明四人核查者群体倾向于判否。",
+  "agree_h01": 17,
+  "agree_h02": 53,
+  "total_ab": 58,
+  "h_split_ab": 41,
+  "split_yes_in_h_split": 0,
+  "bridge_2_2_split": 5,
+  "ext_kappa": 0.6864259283635357,
+  "ext_ac1": 0.7484365283302242,
+  "ext_ab_kappa": 0.3698936107682359,
+  "ext_ac_kappa": 1.0
+}

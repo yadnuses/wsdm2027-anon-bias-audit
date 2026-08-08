@@ -1,0 +1,6 @@
+n=300
+Spearman rho=0.4496 p=2.488e-16
+Pearson r=0.4369 p=2.051e-15
+mean_abs_diff=1.000
+exact=0.4167
+within1=0.6467

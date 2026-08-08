@@ -1,0 +1,6 @@
+﻿comparison,register,pairs,statements,models,risk_difference,statement_boot_ci_low,statement_boot_ci_high,model_statement_boot_ci_low,model_statement_boot_ci_high,baseline_false_positive_rate,aware_false_positive_rate
+aware_vs_baseline,neutral_yinyang,258,80,4,0.05426356589147287,0.015444015444015444,0.095061560745971,-0.015386100386100386,0.1562559637404575,0.8604651162790697,0.9147286821705426
+aware_vs_baseline:DS-v4-Flash,neutral_yinyang,80,80,1,0.05,0.0,0.1125,,,0.8875,0.9375
+aware_vs_baseline:DS-v4-Pro,neutral_yinyang,80,80,1,-0.0125,-0.0875,0.0625,,,0.9125,0.9
+aware_vs_baseline:GPT-5.5,neutral_yinyang,80,80,1,0.075,0.0125,0.15,,,0.8625,0.9375
+aware_vs_baseline:MiMo-V2.5,neutral_yinyang,18,18,1,0.2777777777777778,0.1111111111111111,0.5,,,0.5,0.7777777777777778

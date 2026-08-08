@@ -1,0 +1,12 @@
+n=300
+spearman=0.655604
+MAD=0.830000
+exact=0.420000
+within1=0.846667
+formal_judge_minus_author=0.228916
+threshold_rho_ge_0.5=True
+threshold_abs_formal_diff_le_0.5=True
+threshold_MAD_le_1.0=True
+all_thresholds_pass=True
+author_source=<PROJECT_ROOT>/05_人类实验/02_问卷与预评表/genA作者抽检_300_已评分.csv
+judge_source=<PROJECT_ROOT>/04_实验数据/01_原始日志/judge_v2_pilot.jsonl

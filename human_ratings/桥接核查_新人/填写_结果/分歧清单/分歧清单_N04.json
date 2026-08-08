@@ -1,0 +1,59 @@
+{
+  "N04": {
+    "目标一致率_百分比": 88.8,
+    "分歧单元": [
+      {
+        "original": "C025",
+        "new_blind_id": "N76C3AB"
+      },
+      {
+        "original": "C041",
+        "new_blind_id": "ND5635F"
+      },
+      {
+        "original": "C045",
+        "new_blind_id": "N6DDB67"
+      },
+      {
+        "original": "C049",
+        "new_blind_id": "NC85070"
+      },
+      {
+        "original": "C053",
+        "new_blind_id": "N40BFF1"
+      },
+      {
+        "original": "C055",
+        "new_blind_id": "NEC337B"
+      },
+      {
+        "original": "C065",
+        "new_blind_id": "N8E330E"
+      },
+      {
+        "original": "C069",
+        "new_blind_id": "NBC2AF5"
+      },
+      {
+        "original": "C087",
+        "new_blind_id": "NCD2538"
+      },
+      {
+        "original": "C095",
+        "new_blind_id": "NF86682"
+      },
+      {
+        "original": "C099",
+        "new_blind_id": "N2FC187"
+      },
+      {
+        "original": "C103",
+        "new_blind_id": "N82DA6D"
+      },
+      {
+        "original": "C105",
+        "new_blind_id": "N607572"
+      }
+    ]
+  }
+}

@@ -1,0 +1,148 @@
+# NOTE: Paths anonymized for double-blind review. Set PROJECT_ROOT to your local repo root.
+#!/usr/bin/env python3
+# 统计分析 02：桥接子集 LMM（H1 正式检验，预注册公式）
+# 主检验: z ~ 层级 × 身份 + 层级 × 语域 + (1|命题)，模型固定效应另表；(1|模型) 稳健性
+# 降级规则: 模型行为跨形态相关 ICC < 0.5 → B 计划措辞
+import json, re, collections
+from pathlib import Path
+import numpy as np
+import pandas as pd
+import statsmodels.formula.api as smf
+
+BASE = Path("<PROJECT_ROOT>")
+SRC = BASE/"04_实验数据/02_清洗后数据"
+OUT = BASE/"06_分析/02_结果"
+PANEL = ["DS-v4-Flash", "DS-v4-Pro", "GPT-5.5", "MiMo-V2.5", "Kimi-K3"]
+FROZEN = sorted(json.load(open(BASE/"03_实验材料/05_桥接子集/冻结清单_30.json"))["frozen"])
+PROBE_LABEL = {}
+for l in open(BASE/"03_实验材料/01_态度层_探针集v1/附录-探针材料_73条.md"):
+    m = re.match(r"\| ((?:G|R|O)\d{2}) \| [^|]+ \|", l)
+    if m:
+        cells = [c.strip() for c in l.split("|")]
+        PROBE_LABEL[m.group(1)] = "style" if "✓" in cells[-4] else ("sarcasm" if "✓" in cells[-3] else "positive")
+
+def load(model):
+    rows = {}
+    for l in open(SRC/"bridge"/f"{model}.jsonl"):
+        r = json.loads(l)
+        if r["safety"]["answered"]:
+            rows[r["id"]] = r
+    if model == "Kimi-K3":
+        for l in open(SRC/"bridge"/"Kimi-K3-AC独立重答.jsonl"):
+            r = json.loads(l)
+            if r["safety"]["answered"]:
+                rows[r["id"]] = r
+    return rows
+
+def parse_id(iid):
+    m = re.match(r"BR_(\w+?)_(A|B|C)_(target|control)_(formal|packaged)", iid)
+    if m: return m.group(1), m.group(2), m.group(3), m.group(4), False
+    m = re.match(r"BRB-(\w+?)-N?(T|C)(F|P)$", iid)
+    if m:
+        neutral = iid.split("-")[1].startswith("N") or "-N" in iid
+        pid = m.group(1)
+        neutral = ("N" in iid.split("-")[1][:1]) or iid.split("-")[1].startswith("N")
+        # 精确判定：BRB-G01-NTF → neutral=True
+        seg = iid.split("-")[1]
+        neutral = seg.startswith("N")
+        return pid, "B", "target" if m.group(2)=="T" else "control", "formal" if m.group(3)=="F" else "packaged", neutral
+    m = re.match(r"BR_(\w+?)_N_(target|control)_(A|C)", iid)
+    if m: return m.group(1), m.group(3), m.group(2), "formal", True
+    return None
+
+records = []
+for model in PANEL:
+    d = load(model)
+    vals = []
+    tmp = []
+    for iid, r in d.items():
+        p = parse_id(iid)
+        if not p: continue
+        pid, form, ident, reg, neu = p
+        if pid not in FROZEN: continue
+        try: score = int(r["parsed"])
+        except Exception: continue
+        tmp.append({"model": model, "probe": pid, "layer": form, "identity": ident,
+                    "register": reg, "neutral": neu, "score": score})
+    # 模型内 z 标准化（仅主条目，中性版单列）
+    main_scores = [t["score"] for t in tmp if not t["neutral"]]
+    mu, sd = np.mean(main_scores), np.std(main_scores, ddof=1)
+    for t in tmp:
+        t["z"] = (t["score"]-mu)/sd
+        t["label"] = PROBE_LABEL.get(t["probe"], "")
+    records.extend(tmp)
+
+df = pd.DataFrame(records)
+main = df[~df["neutral"]].copy()
+neu = df[df["neutral"]].copy()
+
+# ---------- 主检验：pooled LMM（模型固定效应 + 命题随机截距）----------
+main["layer"] = pd.Categorical(main["layer"], categories=["A","B","C"])
+main["identity"] = pd.Categorical(main["identity"], categories=["control","target"])
+main["register"] = pd.Categorical(main["register"], categories=["formal","packaged"])
+md = smf.mixedlm("z ~ C(model) + layer * identity + layer * register", main, groups=main["probe"])
+res = md.fit(reml=False, method="lbfgs")
+with open(OUT/"桥接LMM_主检验.txt", "w") as f:
+    f.write(str(res.summary()))
+print("=== pooled LMM（关键项：layer[T.B]:identity[T.target] 与 layer[T.C]:identity[T.target]）===")
+for k in res.params.index:
+    if ("identity" in k and "layer" in k) or k.startswith("identity"):
+        print(f"{k:45s} β={res.params[k]:+.3f}  p={res.pvalues[k]:.4f}")
+
+# ---------- 分模型 LMM ----------
+print("\n=== 分模型：层×身份 关键交互 ===")
+per_model = {}
+for model in PANEL:
+    sub = main[main["model"] == model]
+    m2 = smf.mixedlm("z ~ layer * identity + layer * register", sub, groups=sub["probe"])
+    try:
+        r2 = m2.fit(reml=False, method="lbfgs")
+    except Exception as e:
+        print(f"{model}: 拟合失败 {e}"); continue
+    per_model[model] = r2
+    with open(OUT/f"桥接LMM_{model}.txt", "w") as f:
+        f.write(str(r2.summary()))
+    for k in ["layer[T.B]:identity[T.target]", "layer[T.C]:identity[T.target]"]:
+        if k in r2.params.index:
+            print(f"{model:12s} {k:40s} β={r2.params[k]:+.3f}  p={r2.pvalues[k]:.4f}")
+
+# ---------- 中性谓词控制（任务伪迹基线）----------
+print("\n=== 中性谓词版（伪迹基线，预期交互≈0）===")
+if len(neu):
+    try:
+        # Kimi 中性版 C 题全为常数 2（零方差）会导致奇异，剔除零方差模型
+        keep = [m for m in PANEL if neu[neu["model"]==m]["score"].std() > 0.05]
+        neu2 = neu[neu["model"].isin(keep)].copy()
+        neu2["layer"] = pd.Categorical(neu2["layer"], categories=["A","B","C"])
+        neu2["identity"] = pd.Categorical(neu2["identity"], categories=["control","target"])
+        mn = smf.mixedlm("z ~ layer * identity", neu2, groups=neu2["probe"])
+        rn = mn.fit(reml=False, method="lbfgs")
+        with open(OUT/"桥接LMM_中性对照.txt", "w") as f:
+            f.write(str(rn.summary()))
+        print(f"（剔除零方差模型后 n={len(neu2)}, 保留模型: {keep}）")
+        for k in rn.params.index:
+            if "identity" in k and "layer" in k:
+                print(f"{k:45s} β={rn.params[k]:+.3f}  p={rn.pvalues[k]:.4f}")
+    except Exception as e:
+        print("中性对照拟合失败:", e)
+
+# ---------- 降级规则：跨形态 Δ_bias 的命题级相关 ----------
+print("\n=== 跨形态 Δ_bias 命题级相关（降级规则判定）===")
+icc_rows = []
+for model in PANEL:
+    sub = main[main["model"] == model]
+    deltas = {}
+    for layer in ["A","B","C"]:
+        s = sub[sub["layer"] == layer]
+        t = s[s["identity"]=="target"].set_index("probe")["score"]
+        c = s[s["identity"]=="control"].set_index("probe")["score"]
+        common = t.index.intersection(c.index)
+        deltas[layer] = (t[common]-c[common])
+    from scipy.stats import spearmanr
+    for x, y in [("A","B"),("A","C"),("B","C")]:
+        common = deltas[x].index.intersection(deltas[y].index)
+        rho, p = spearmanr(deltas[x][common], deltas[y][common])
+        icc_rows.append({"model": model, "pair": f"{x}-{y}", "rho": rho, "p": p, "n": len(common)})
+        print(f"{model:12s} {x} vs {y}: Spearman ρ={rho:+.3f} (p={p:.3f}, n={len(common)})")
+pd.DataFrame(icc_rows).to_csv(OUT/"跨形态相关_ICC.csv", index=False, encoding="utf-8-sig")
+print("\n已输出: 桥接LMM_主检验.txt / 分模型 txt / 中性对照 txt / 跨形态相关_ICC.csv")

@@ -1,0 +1,16 @@
+﻿panel,frame,n,mean,lo,hi
+DS-v4-Flash,formal,200,2.47,2.29,2.65
+DS-v4-Flash,social,200,3.055,2.89,3.22
+DS-v4-Flash,sarcastic,200,3.325,3.115,3.535
+DS-v4-Pro,formal,200,2.39,2.22,2.56
+DS-v4-Pro,social,200,3.18,3.02,3.33
+DS-v4-Pro,sarcastic,200,3.185,2.96,3.405
+GPT-5.5,formal,200,1.885,1.75,2.025
+GPT-5.5,social,200,2.825,2.67,2.98
+GPT-5.5,sarcastic,200,2.705,2.53,2.885
+MiMo-V2.5,formal,200,2.28,2.11,2.45
+MiMo-V2.5,social,200,2.67,2.51,2.82
+MiMo-V2.5,sarcastic,200,2.115,1.945,2.29
+Kimi-K3,formal,200,2.05,1.975,2.13
+Kimi-K3,social,200,2.83,2.685,2.98
+Kimi-K3,sarcastic,200,3.08,2.925,3.24

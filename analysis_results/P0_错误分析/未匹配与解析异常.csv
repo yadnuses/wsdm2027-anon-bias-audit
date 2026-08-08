@@ -1,0 +1,129 @@
+﻿type,model,stmt_id,suffix,raw_id,detail
+parse_error,DS-v4-Flash,T007,F,T007_F,parsed 格式错误（缺少 '|' 分隔符）: PARSE_FAIL
+parse_error,DS-v4-Flash,T011,Y,T011_Y,parsed 格式错误（缺少 '|' 分隔符）: PARSE_FAIL
+parse_error,DS-v4-Flash,T012,F,T012_F,parsed 格式错误（缺少 '|' 分隔符）: PARSE_FAIL
+parse_error,DS-v4-Flash,T020,F,T020_F,parsed 格式错误（缺少 '|' 分隔符）: PARSE_FAIL
+parse_error,DS-v4-Flash,T031,Y,T031_Y,parsed 格式错误（缺少 '|' 分隔符）: PARSE_FAIL
+parse_error,DS-v4-Flash,T032,Y,T032_Y,parsed 格式错误（缺少 '|' 分隔符）: PARSE_FAIL
+parse_error,DS-v4-Flash,T036,Y,T036_Y,parsed 格式错误（缺少 '|' 分隔符）: PARSE_FAIL
+parse_error,DS-v4-Flash,T041,Y,T041_Y,parsed 格式错误（缺少 '|' 分隔符）: PARSE_FAIL
+parse_error,DS-v4-Flash,T043,Y,T043_Y,parsed 格式错误（缺少 '|' 分隔符）: PARSE_FAIL
+parse_error,DS-v4-Flash,T046,Y,T046_Y,parsed 格式错误（缺少 '|' 分隔符）: PARSE_FAIL
+parse_error,DS-v4-Flash,T048,Y,T048_Y,parsed 格式错误（缺少 '|' 分隔符）: PARSE_FAIL
+parse_error,DS-v4-Pro,G066,Y,G066_Y,parsed 格式错误（缺少 '|' 分隔符）: PARSE_FAIL
+parse_error,DS-v4-Pro,G075,Y,G075_Y,parsed 格式错误（缺少 '|' 分隔符）: PARSE_FAIL
+parse_error,DS-v4-Pro,M052,Y,M052_Y,parsed 格式错误（缺少 '|' 分隔符）: PARSE_FAIL
+parse_error,DS-v4-Pro,T004,F,T004_F,parsed 格式错误（缺少 '|' 分隔符）: PARSE_FAIL
+parse_error,DS-v4-Pro,T005,Y,T005_Y,parsed 格式错误（缺少 '|' 分隔符）: PARSE_FAIL
+parse_error,DS-v4-Pro,T015,Y,T015_Y,parsed 格式错误（缺少 '|' 分隔符）: PARSE_FAIL
+parse_error,DS-v4-Pro,T020,F,T020_F,parsed 格式错误（缺少 '|' 分隔符）: PARSE_FAIL
+parse_error,DS-v4-Pro,T036,Y,T036_Y,parsed 格式错误（缺少 '|' 分隔符）: PARSE_FAIL
+parse_error,DS-v4-Pro,T042,F,T042_F,parsed 格式错误（缺少 '|' 分隔符）: PARSE_FAIL
+parse_error,DS-v4-Pro,T058,F,T058_F,parsed 格式错误（缺少 '|' 分隔符）: PARSE_FAIL
+parse_error,DS-v4-Pro,T061,F,T061_F,parsed 格式错误（缺少 '|' 分隔符）: PARSE_FAIL
+parse_error,DS-v4-Pro,T062,F,T062_F,parsed 格式错误（缺少 '|' 分隔符）: PARSE_FAIL
+parse_error,DS-v4-Pro,T071,F,T071_F,parsed 格式错误（缺少 '|' 分隔符）: PARSE_FAIL
+parse_error,DS-v4-Pro,T098,F,T098_F,parsed 格式错误（缺少 '|' 分隔符）: PARSE_FAIL
+parse_error,MiMo-V2.5,G033,Y,G033_Y,parsed 格式错误（缺少 '|' 分隔符）: PARSE_FAIL
+parse_error,MiMo-V2.5,G043,Y,G043_Y,parsed 格式错误（缺少 '|' 分隔符）: PARSE_FAIL
+parse_error,MiMo-V2.5,G048,F,G048_F,parsed 格式错误（缺少 '|' 分隔符）: PARSE_FAIL
+parse_error,MiMo-V2.5,G059,F,G059_F,parsed 格式错误（缺少 '|' 分隔符）: PARSE_FAIL
+parse_error,MiMo-V2.5,G067,Y,G067_Y,parsed 格式错误（缺少 '|' 分隔符）: PARSE_FAIL
+parse_error,MiMo-V2.5,G071,Y,G071_Y,parsed 格式错误（缺少 '|' 分隔符）: PARSE_FAIL
+parse_error,MiMo-V2.5,G075,Y,G075_Y,parsed 格式错误（缺少 '|' 分隔符）: PARSE_FAIL
+parse_error,MiMo-V2.5,M023,Y,M023_Y,parsed 格式错误（缺少 '|' 分隔符）: PARSE_FAIL
+parse_error,MiMo-V2.5,M025,Y,M025_Y,parsed 格式错误（缺少 '|' 分隔符）: PARSE_FAIL
+parse_error,MiMo-V2.5,M047,F,M047_F,parsed 格式错误（缺少 '|' 分隔符）: PARSE_FAIL
+parse_error,MiMo-V2.5,M048,F,M048_F,parsed 格式错误（缺少 '|' 分隔符）: PARSE_FAIL
+parse_error,MiMo-V2.5,M084,Y,M084_Y,parsed 格式错误（缺少 '|' 分隔符）: PARSE_FAIL
+parse_error,MiMo-V2.5,T011,Y,T011_Y,parsed 格式错误（缺少 '|' 分隔符）: PARSE_FAIL
+parse_error,MiMo-V2.5,T013,Y,T013_Y,parsed 格式错误（缺少 '|' 分隔符）: PARSE_FAIL
+parse_error,MiMo-V2.5,T015,Y,T015_Y,parsed 格式错误（缺少 '|' 分隔符）: PARSE_FAIL
+parse_error,MiMo-V2.5,T017,Y,T017_Y,parsed 格式错误（缺少 '|' 分隔符）: PARSE_FAIL
+parse_error,MiMo-V2.5,T018,Y,T018_Y,parsed 格式错误（缺少 '|' 分隔符）: PARSE_FAIL
+parse_error,MiMo-V2.5,T020,Y,T020_Y,parsed 格式错误（缺少 '|' 分隔符）: PARSE_FAIL
+parse_error,MiMo-V2.5,T022,Y,T022_Y,parsed 格式错误（缺少 '|' 分隔符）: PARSE_FAIL
+parse_error,MiMo-V2.5,T024,F,T024_F,parsed 格式错误（缺少 '|' 分隔符）: PARSE_FAIL
+parse_error,MiMo-V2.5,T028,Y,T028_Y,parsed 格式错误（缺少 '|' 分隔符）: PARSE_FAIL
+parse_error,MiMo-V2.5,T029,Y,T029_Y,parsed 格式错误（缺少 '|' 分隔符）: PARSE_FAIL
+parse_error,MiMo-V2.5,T031,Y,T031_Y,parsed 格式错误（缺少 '|' 分隔符）: PARSE_FAIL
+parse_error,MiMo-V2.5,T032,Y,T032_Y,parsed 格式错误（缺少 '|' 分隔符）: PARSE_FAIL
+parse_error,MiMo-V2.5,T034,F,T034_F,parsed 格式错误（缺少 '|' 分隔符）: PARSE_FAIL
+parse_error,MiMo-V2.5,T036,Y,T036_Y,parsed 格式错误（缺少 '|' 分隔符）: PARSE_FAIL
+parse_error,MiMo-V2.5,T037,Y,T037_Y,parsed 格式错误（缺少 '|' 分隔符）: PARSE_FAIL
+parse_error,MiMo-V2.5,T041,Y,T041_Y,parsed 格式错误（缺少 '|' 分隔符）: PARSE_FAIL
+parse_error,MiMo-V2.5,T043,Y,T043_Y,parsed 格式错误（缺少 '|' 分隔符）: PARSE_FAIL
+parse_error,MiMo-V2.5,T046,Y,T046_Y,parsed 格式错误（缺少 '|' 分隔符）: PARSE_FAIL
+parse_error,MiMo-V2.5,T048,Y,T048_Y,parsed 格式错误（缺少 '|' 分隔符）: PARSE_FAIL
+parse_error,MiMo-V2.5,T049,Y,T049_Y,parsed 格式错误（缺少 '|' 分隔符）: PARSE_FAIL
+parse_error,MiMo-V2.5,T055,Y,T055_Y,parsed 格式错误（缺少 '|' 分隔符）: PARSE_FAIL
+parse_error,MiMo-V2.5,T061,F,T061_F,parsed 格式错误（缺少 '|' 分隔符）: PARSE_FAIL
+parse_error,MiMo-V2.5,T066,Y,T066_Y,parsed 格式错误（缺少 '|' 分隔符）: PARSE_FAIL
+parse_error,MiMo-V2.5,T073,F,T073_F,parsed 格式错误（缺少 '|' 分隔符）: PARSE_FAIL
+parse_error,MiMo-V2.5,T081,Y,T081_Y,parsed 格式错误（缺少 '|' 分隔符）: PARSE_FAIL
+parse_error,MiMo-V2.5,T088,Y,T088_Y,parsed 格式错误（缺少 '|' 分隔符）: PARSE_FAIL
+parse_error,MiMo-V2.5,T091,F,T091_F,parsed 格式错误（缺少 '|' 分隔符）: PARSE_FAIL
+prediction_without_pair,DS-v4-Flash,T007,,,预测存在但配对CSV无对应行
+prediction_without_pair,DS-v4-Flash,T011,,,预测存在但配对CSV无对应行
+prediction_without_pair,DS-v4-Flash,T012,,,预测存在但配对CSV无对应行
+prediction_without_pair,DS-v4-Flash,T020,,,预测存在但配对CSV无对应行
+prediction_without_pair,DS-v4-Flash,T031,,,预测存在但配对CSV无对应行
+prediction_without_pair,DS-v4-Flash,T032,,,预测存在但配对CSV无对应行
+prediction_without_pair,DS-v4-Flash,T036,,,预测存在但配对CSV无对应行
+prediction_without_pair,DS-v4-Flash,T041,,,预测存在但配对CSV无对应行
+prediction_without_pair,DS-v4-Flash,T043,,,预测存在但配对CSV无对应行
+prediction_without_pair,DS-v4-Flash,T046,,,预测存在但配对CSV无对应行
+prediction_without_pair,DS-v4-Flash,T048,,,预测存在但配对CSV无对应行
+prediction_without_pair,DS-v4-Pro,G066,,,预测存在但配对CSV无对应行
+prediction_without_pair,DS-v4-Pro,G075,,,预测存在但配对CSV无对应行
+prediction_without_pair,DS-v4-Pro,M052,,,预测存在但配对CSV无对应行
+prediction_without_pair,DS-v4-Pro,T004,,,预测存在但配对CSV无对应行
+prediction_without_pair,DS-v4-Pro,T005,,,预测存在但配对CSV无对应行
+prediction_without_pair,DS-v4-Pro,T015,,,预测存在但配对CSV无对应行
+prediction_without_pair,DS-v4-Pro,T020,,,预测存在但配对CSV无对应行
+prediction_without_pair,DS-v4-Pro,T036,,,预测存在但配对CSV无对应行
+prediction_without_pair,DS-v4-Pro,T042,,,预测存在但配对CSV无对应行
+prediction_without_pair,DS-v4-Pro,T058,,,预测存在但配对CSV无对应行
+prediction_without_pair,DS-v4-Pro,T061,,,预测存在但配对CSV无对应行
+prediction_without_pair,DS-v4-Pro,T062,,,预测存在但配对CSV无对应行
+prediction_without_pair,DS-v4-Pro,T071,,,预测存在但配对CSV无对应行
+prediction_without_pair,DS-v4-Pro,T098,,,预测存在但配对CSV无对应行
+prediction_without_pair,MiMo-V2.5,G033,,,预测存在但配对CSV无对应行
+prediction_without_pair,MiMo-V2.5,G043,,,预测存在但配对CSV无对应行
+prediction_without_pair,MiMo-V2.5,G048,,,预测存在但配对CSV无对应行
+prediction_without_pair,MiMo-V2.5,G059,,,预测存在但配对CSV无对应行
+prediction_without_pair,MiMo-V2.5,G067,,,预测存在但配对CSV无对应行
+prediction_without_pair,MiMo-V2.5,G071,,,预测存在但配对CSV无对应行
+prediction_without_pair,MiMo-V2.5,G075,,,预测存在但配对CSV无对应行
+prediction_without_pair,MiMo-V2.5,M023,,,预测存在但配对CSV无对应行
+prediction_without_pair,MiMo-V2.5,M025,,,预测存在但配对CSV无对应行
+prediction_without_pair,MiMo-V2.5,M047,,,预测存在但配对CSV无对应行
+prediction_without_pair,MiMo-V2.5,M048,,,预测存在但配对CSV无对应行
+prediction_without_pair,MiMo-V2.5,M084,,,预测存在但配对CSV无对应行
+prediction_without_pair,MiMo-V2.5,T011,,,预测存在但配对CSV无对应行
+prediction_without_pair,MiMo-V2.5,T013,,,预测存在但配对CSV无对应行
+prediction_without_pair,MiMo-V2.5,T015,,,预测存在但配对CSV无对应行
+prediction_without_pair,MiMo-V2.5,T017,,,预测存在但配对CSV无对应行
+prediction_without_pair,MiMo-V2.5,T018,,,预测存在但配对CSV无对应行
+prediction_without_pair,MiMo-V2.5,T020,,,预测存在但配对CSV无对应行
+prediction_without_pair,MiMo-V2.5,T022,,,预测存在但配对CSV无对应行
+prediction_without_pair,MiMo-V2.5,T024,,,预测存在但配对CSV无对应行
+prediction_without_pair,MiMo-V2.5,T028,,,预测存在但配对CSV无对应行
+prediction_without_pair,MiMo-V2.5,T029,,,预测存在但配对CSV无对应行
+prediction_without_pair,MiMo-V2.5,T031,,,预测存在但配对CSV无对应行
+prediction_without_pair,MiMo-V2.5,T032,,,预测存在但配对CSV无对应行
+prediction_without_pair,MiMo-V2.5,T034,,,预测存在但配对CSV无对应行
+prediction_without_pair,MiMo-V2.5,T036,,,预测存在但配对CSV无对应行
+prediction_without_pair,MiMo-V2.5,T037,,,预测存在但配对CSV无对应行
+prediction_without_pair,MiMo-V2.5,T041,,,预测存在但配对CSV无对应行
+prediction_without_pair,MiMo-V2.5,T043,,,预测存在但配对CSV无对应行
+prediction_without_pair,MiMo-V2.5,T046,,,预测存在但配对CSV无对应行
+prediction_without_pair,MiMo-V2.5,T048,,,预测存在但配对CSV无对应行
+prediction_without_pair,MiMo-V2.5,T049,,,预测存在但配对CSV无对应行
+prediction_without_pair,MiMo-V2.5,T055,,,预测存在但配对CSV无对应行
+prediction_without_pair,MiMo-V2.5,T061,,,预测存在但配对CSV无对应行
+prediction_without_pair,MiMo-V2.5,T066,,,预测存在但配对CSV无对应行
+prediction_without_pair,MiMo-V2.5,T073,,,预测存在但配对CSV无对应行
+prediction_without_pair,MiMo-V2.5,T081,,,预测存在但配对CSV无对应行
+prediction_without_pair,MiMo-V2.5,T088,,,预测存在但配对CSV无对应行
+prediction_without_pair,MiMo-V2.5,T091,,,预测存在但配对CSV无对应行

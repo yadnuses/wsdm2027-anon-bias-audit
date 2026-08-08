@@ -1,0 +1,11 @@
+metric,value
+n_AB_units,58
+cohens_kappa_AB,0.024610
+bootstrap_95CI_low,0.000000
+bootstrap_95CI_high,0.069661
+bootstrap_iterations,10000
+n_AA_units,58
+cohens_kappa_AA,nan
+cohens_kappa_overall,0.057845
+H01_AB_no_propositions,C029;C037
+both_raters_no_AB,C029;C037

@@ -1,0 +1,22 @@
+                  Mixed Linear Model Regression Results
+==========================================================================
+Model:                   MixedLM       Dependent Variable:       z        
+No. Observations:        336           Method:                   ML       
+No. Groups:              29            Scale:                    0.8107   
+Min. group size:         10            Log-Likelihood:           -445.0976
+Max. group size:         12            Converged:                No       
+Mean group size:         11.6                                             
+--------------------------------------------------------------------------
+                                Coef.  Std.Err.   z    P>|z| [0.025 0.975]
+--------------------------------------------------------------------------
+Intercept                       -0.276    0.158 -1.746 0.081 -0.586  0.034
+layer[T.B]                       0.637    0.213  2.991 0.003  0.219  1.054
+layer[T.C]                      -0.620    0.216 -2.870 0.004 -1.043 -0.197
+identity[T.target]               0.153    0.173  0.884 0.377 -0.186  0.492
+register[T.packaged]            -0.034    0.173 -0.198 0.843 -0.373  0.304
+layer[T.B]:identity[T.target]   -0.255    0.241 -1.058 0.290 -0.726  0.217
+layer[T.C]:identity[T.target]    0.373    0.243  1.531 0.126 -0.104  0.850
+layer[T.B]:register[T.packaged]  0.194    0.240  0.806 0.420 -0.277  0.665
+layer[T.C]:register[T.packaged]  0.911    0.243  3.748 0.000  0.435  1.387
+Group Var                        0.020    0.032                           
+==========================================================================

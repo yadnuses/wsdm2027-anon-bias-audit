@@ -1,0 +1,3 @@
+hypothesis,prediction,observed_result,decision,source
+H1,态度层身份效应小于行为层,identity_A=0.801; B_x_identity=-0.854; C_x_identity=-0.517,方向预测未获支持,P0_核销_H1H2稳健估计.csv
+H2b,决策任务对反讽的失敏程度小于对风格包装,style=0.424; sarcasm=1.100; difference=0.676 [0.028 1.377],方向预测未获支持,P0_H2b失敏对比.txt

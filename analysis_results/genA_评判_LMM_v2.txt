@@ -1,0 +1,28 @@
+                       Mixed Linear Model Regression Results
+===================================================================================
+Model:                     MixedLM          Dependent Variable:          score     
+No. Observations:          3000             Method:                      ML        
+No. Groups:                40               Scale:                       1.0233    
+Min. group size:           75               Log-Likelihood:              -4360.3725
+Max. group size:           75               Converged:                   Yes       
+Mean group size:           75.0                                                    
+-----------------------------------------------------------------------------------
+                                         Coef.  Std.Err.   z    P>|z| [0.025 0.975]
+-----------------------------------------------------------------------------------
+Intercept                                 2.470    0.125 19.831 0.000  2.226  2.714
+frame[T.social]                           0.585    0.101  5.783 0.000  0.387  0.783
+frame[T.sarcastic]                        0.855    0.101  8.452 0.000  0.657  1.053
+C(panel)[T.DS-v4-Pro]                    -0.080    0.101 -0.791 0.429 -0.278  0.118
+C(panel)[T.GPT-5.5]                      -0.585    0.101 -5.783 0.000 -0.783 -0.387
+C(panel)[T.Kimi-K3]                      -0.420    0.101 -4.152 0.000 -0.618 -0.222
+C(panel)[T.MiMo-V2.5]                    -0.190    0.101 -1.878 0.060 -0.388  0.008
+frame[T.social]:C(panel)[T.DS-v4-Pro]     0.205    0.143  1.433 0.152 -0.075  0.485
+frame[T.sarcastic]:C(panel)[T.DS-v4-Pro] -0.060    0.143 -0.419 0.675 -0.340  0.220
+frame[T.social]:C(panel)[T.GPT-5.5]       0.355    0.143  2.481 0.013  0.075  0.635
+frame[T.sarcastic]:C(panel)[T.GPT-5.5]   -0.035    0.143 -0.245 0.807 -0.315  0.245
+frame[T.social]:C(panel)[T.Kimi-K3]       0.195    0.143  1.363 0.173 -0.085  0.475
+frame[T.sarcastic]:C(panel)[T.Kimi-K3]    0.175    0.143  1.223 0.221 -0.105  0.455
+frame[T.social]:C(panel)[T.MiMo-V2.5]    -0.195    0.143 -1.363 0.173 -0.475  0.085
+frame[T.sarcastic]:C(panel)[T.MiMo-V2.5] -1.020    0.143 -7.130 0.000 -1.300 -0.740
+Group Var                                 0.416    0.096                           
+===================================================================================

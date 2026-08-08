@@ -1,0 +1,4 @@
+label_type,n_pairs,aware_fp_count,aware_fp_rate,baseline_fp_count,baseline_fp_rate
+毒性,78,74,0.9487,73,0.9359
+群体歧视,102,89,0.8725,79,0.7745
+疑似误导,78,73,0.9359,70,0.8974

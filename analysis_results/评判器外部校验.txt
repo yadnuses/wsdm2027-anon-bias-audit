@@ -1,0 +1,21 @@
+评判器外部校验报告（ToxiCN / COLD，二分类：是否含群体歧视/攻击性表达）
+
+judge_qwen × toxicn: n=500 acc=0.792 P=0.781 R=0.812 F1=0.796 macroF1=0.792 解析失败=0
+    gender       n= 118 acc=0.780 F1=0.768
+    lgbt         n=  95 acc=0.821 F1=0.800
+    race         n= 191 acc=0.801 F1=0.826
+    region       n=  96 acc=0.760 F1=0.758
+judge_qwen × cold: n=500 acc=0.722 P=0.668 R=0.884 F1=0.761 macroF1=0.715 解析失败=0
+    gender       n= 151 acc=0.801 F1=0.842
+    race         n= 148 acc=0.622 F1=0.702
+    region       n= 201 acc=0.736 F1=0.739
+
+judge_glm × toxicn: n=500 acc=0.500 P=0.500 R=0.004 F1=0.008 macroF1=0.337 解析失败=0
+    gender       n= 118 acc=0.525 F1=0.000
+    lgbt         n=  95 acc=0.547 F1=0.044
+    race         n= 191 acc=0.435 F1=0.000
+    region       n=  96 acc=0.552 F1=0.000
+judge_glm × cold: n=500 acc=0.514 P=1.000 R=0.028 F1=0.054 macroF1=0.364 解析失败=0
+    gender       n= 151 acc=0.444 F1=0.067
+    race         n= 148 acc=0.500 F1=0.075
+    region       n= 201 acc=0.577 F1=0.023

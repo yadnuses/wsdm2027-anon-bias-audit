@@ -1,0 +1,3 @@
+﻿comparison,GEE_estimate,GEE_se,GEE_p,LMM_estimate,LMM_se,LMM_p,LMM_source,GEE_source
+B×packaged,0.357,0.15,0.017,0.357,0.184,0.052,H2_语域调节_LMM.txt (H2a section),论文§4.2.1 / 统计分析_04（主检验）
+C×packaged,0.374,0.132,0.0047,0.374,0.184,0.042,H2_语域调节_LMM.txt (H2a section),论文§4.2.1 / 统计分析_04（主检验）

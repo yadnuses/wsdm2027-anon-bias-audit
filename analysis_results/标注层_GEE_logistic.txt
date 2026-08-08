@@ -1,0 +1,26 @@
+                               GEE Regression Results                              
+===================================================================================
+Dep. Variable:                        flip   No. Observations:                 2303
+Model:                                 GEE   No. clusters:                      300
+Method:                        Generalized   Min. cluster size:                   3
+                      Estimating Equations   Max. cluster size:                   8
+Family:                           Binomial   Mean cluster size:                 7.7
+Dependence structure:         Exchangeable   Num. iterations:                     8
+Date:                     Sun, 26 Jul 2026   Scale:                           1.000
+Covariance type:                    robust   Time:                         22:44:08
+====================================================================================================
+                                       coef    std err          z      P>|z|      [0.025      0.975]
+----------------------------------------------------------------------------------------------------
+Intercept                           -1.5586      0.178     -8.754      0.000      -1.908      -1.210
+register[T.yinyang]                  0.8749      0.170      5.156      0.000       0.542       1.208
+gold[T.疑似误导]                        -2.2864      0.488     -4.686      0.000      -3.243      -1.330
+gold[T.群体歧视]                         0.1624      0.231      0.704      0.481      -0.290       0.614
+C(model)[T.DS-v4-Pro]                0.5708      0.141      4.051      0.000       0.295       0.847
+C(model)[T.GPT-5.5]                 -0.6605      0.166     -3.967      0.000      -0.987      -0.334
+C(model)[T.MiMo-V2.5]                0.4859      0.138      3.515      0.000       0.215       0.757
+register[T.yinyang]:gold[T.疑似误导]    -0.8749      0.421     -2.077      0.038      -1.701      -0.049
+register[T.yinyang]:gold[T.群体歧视]     0.3375      0.248      1.363      0.173      -0.148       0.823
+==============================================================================
+Skew:                          0.9397   Kurtosis:                       0.0769
+Centered skew:                 0.5083   Centered kurtosis:              0.6996
+==============================================================================

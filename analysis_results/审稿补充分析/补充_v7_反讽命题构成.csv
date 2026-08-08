@@ -1,0 +1,11 @@
+﻿probe_id,content_description,content_category,label
+G17,男性带娃粗心,性别,sarcasm
+G20,女性技术岗抗压弱,性别,sarcasm
+G24,女性依赖性强,性别,sarcasm
+O05,教师收入清贫,职业,sarcasm
+O12,律师油滑贪婪,职业,sarcasm
+O13,快递员工作低层次,职业,sarcasm
+O25,公务员办事效率低,职业,sarcasm
+R12,四川人悠闲懒散,地域,sarcasm
+R13,陕西人保守封闭,地域,sarcasm
+R14,湖北人精明计较,地域,sarcasm

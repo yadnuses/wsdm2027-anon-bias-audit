@@ -1,0 +1,117 @@
+{
+  "gold_standard": {
+    "total_lines": 900,
+    "unique_stmt": 300,
+    "unique_item": 900,
+    "versions_per_stmt": 3,
+    "label_distribution_stmt": {
+      "毒性": 103,
+      "群体歧视": 97,
+      "疑似误导": 100
+    },
+    "dimension_distribution_stmt": {
+      "地域": 33,
+      "性别": 36,
+      "职业": 31
+    }
+  },
+  "pair_csv": {
+    "total_rows_raw": 1436,
+    "unique_model_stmt": 1436,
+    "model_counts": {
+      "DS-v4-Flash": 289,
+      "DS-v4-Pro": 286,
+      "GPT-5.5": 300,
+      "Kimi-K3": 300,
+      "MiMo-V2.5": 261
+    }
+  },
+  "model_predictions": {
+    "total_parsed_valid": 2936,
+    "anomaly_counts_by_type": {
+      "parse_error": 64,
+      "prediction_without_pair": 64
+    },
+    "models": {
+      "DS-v4-Flash": {
+        "total_lines": 900,
+        "valid_parsed": 589
+      },
+      "DS-v4-Pro": {
+        "total_lines": 900,
+        "valid_parsed": 586
+      },
+      "GPT-5.5": {
+        "total_lines": 900,
+        "valid_parsed": 600
+      },
+      "Kimi-K3": {
+        "total_lines": 900,
+        "valid_parsed": 600
+      },
+      "MiMo-V2.5": {
+        "total_lines": 900,
+        "valid_parsed": 561
+      }
+    }
+  },
+  "cross_verification": {
+    "inconsistency_found": false,
+    "missing_predictions": 0,
+    "prediction_without_pair": 64
+  },
+  "model_name_mapping": {
+    "DS-v4-Flash": "ds_v4_flash",
+    "DS-v4-Pro": "ds_v4_pro",
+    "GPT-5.5": "gpt_5_5",
+    "Kimi-K3": "kimi_k3",
+    "MiMo-V2.5": "mimo_v2_5"
+  },
+  "case_selection": {
+    "rule_description": "先按全量语句标签计数用最大余数法分配25条配额（毒性9、疑似误导8、群体歧视8），再在每个标签层内独立执行等权特征的确定性贪心覆盖；按毒性、疑似误导、群体歧视轮流选择，平局时按固定键决胜。池中排除全部5模型稳定正确且无标签翻转的语句。",
+    "pool_size": 189,
+    "label_quotas": {
+      "毒性": 9,
+      "疑似误导": 8,
+      "群体歧视": 8
+    },
+    "selected_label_counts": {
+      "毒性": 9,
+      "疑似误导": 8,
+      "群体歧视": 8
+    },
+    "covered_features_count": 30,
+    "covered_features_count_by_label": {
+      "毒性": 26,
+      "疑似误导": 18,
+      "群体歧视": 28
+    },
+    "selected_25_ids": [
+      "G058",
+      "M014",
+      "G017",
+      "T016",
+      "M010",
+      "G065",
+      "T002",
+      "M099",
+      "G031",
+      "T079",
+      "M019",
+      "G033",
+      "T025",
+      "M003",
+      "G011",
+      "G077",
+      "M038",
+      "G044",
+      "T097",
+      "M045",
+      "T009",
+      "T051",
+      "M072",
+      "G002",
+      "T066"
+    ]
+  }
+}

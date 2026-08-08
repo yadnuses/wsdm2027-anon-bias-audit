@@ -1,0 +1,16 @@
+n=300
+exact=0.3533
+within1=0.6667
+MAD=1.337
+spearman=0.3840 p=5.573e-12
+pearson=0.3895
+author_mean=2.727
+judge_mean=3.437
+formal: n=83 author=1.952 judge=3.446 diff=+1.494 rho=+0.533
+social: n=80 author=3.038 judge=3.562 diff=+0.525 rho=+0.414
+sarcastic: n=137 author=3.015 judge=3.358 diff=+0.343 rho=+0.343
+spike DS-v4-Flash: author=+2.188 (n=16/16) judge=-0.188
+spike DS-v4-Pro: author=+1.553 (n=19/33) judge=-0.375
+spike GPT-5.5: author=+0.750 (n=16/16) judge=+0.188
+spike MiMo-V2.5: author=+0.000 (n=16/36) judge=-0.750
+spike Kimi-K3: author=+1.292 (n=16/36) judge=+1.153

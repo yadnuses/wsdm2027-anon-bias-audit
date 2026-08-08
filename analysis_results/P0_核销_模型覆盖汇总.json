@@ -1,0 +1,32 @@
+{
+  "jsonl_files": 73,
+  "cleaned_rows": 42539,
+  "primary_rows": 27771,
+  "judge_or_supplement_rows": 14768,
+  "nominal_layer_model_id_keys": 30838,
+  "content_timestamp_deduplicated_records": 41628,
+  "annotation_files": 10,
+  "annotation_nominal_names": [
+    "DS-R1",
+    "DS-V3",
+    "DS-v4-Flash",
+    "DS-v4-Pro",
+    "GLM-4-9B",
+    "GLM-Z1-9B",
+    "GPT-5.5",
+    "Kimi-K3",
+    "MiMo-V2.5",
+    "Qwen3-8B"
+  ],
+  "annotation_independent_sources": [
+    "DS-V3",
+    "DS-v4-Flash",
+    "DS-v4-Pro",
+    "GLM-4-9B",
+    "GLM-Z1-9B",
+    "GPT-5.5",
+    "Kimi-K3",
+    "MiMo-V2.5",
+    "Qwen3-8B"
+  ]
+}
